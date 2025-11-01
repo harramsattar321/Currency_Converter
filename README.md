@@ -91,5 +91,3 @@ When currencies are changed:
 ---
 
  
-BS Computer Science – Namal University  
-Passionate about Web Development and Real-World Projects
